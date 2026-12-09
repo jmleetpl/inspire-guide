@@ -23,6 +23,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Libre Frankli
 h1{font-size:clamp(32px,5vw,48px);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin:0 0 14px;text-wrap:balance}
 .lead{font-size:18px;max-width:62ch;margin:0}
 .lead b{color:var(--b)}
+.lead.size{margin-top:10px}
 .chart{background:var(--paper);border:1px solid var(--rule);padding:22px clamp(14px,3vw,28px);margin-top:26px}
 .chart h3{font-size:18px;margin:0 0 4px}
 .key{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin-bottom:14px}
@@ -66,6 +67,7 @@ footer{color:var(--mute);font-size:14px}
 <div class="wrap">
 <h1>INSPIRE 자료를 쓰려는 참가자 안내</h1>
 <p class="lead">INSPIRE(서울대병원 공개 수술 자료)와 랄프톤 자료의 변수, 사건 빈도, 약 기록을 나란히 정리했습니다. 주제는 예시입니다.</p>
+<p class="lead size">INSPIRE 전체는 2011–2020년 모든 과의 수술 <b>약 13만 건</b>입니다. 이 페이지의 INSPIRE 수치는 그중 일반외과 18세 이상 환자의 첫 수술 <b>약 30,860명</b>으로 셌습니다.</p>
 <div class="tools"><a class="btn" href="INSPIRE_guide.md" target="_blank" rel="noopener">md 파일 열기</a><button class="btn alt" id="cp" type="button">마크다운 복사</button><small id="cpm">Claude나 다른 도구에 넣을 때 쓰세요. 표와 제목이 그대로 들어갑니다.</small></div>
 <div class="chart" role="img" aria-label="랄프톤과 INSPIRE의 사건 빈도 비교 막대그림">
 <h3>사건 빈도 비교</h3>
@@ -78,7 +80,7 @@ footer{color:var(--mute);font-size:14px}
 <nav class="scroll" aria-label="이 페이지의 부분"><a href="#s1">이용 조건</a><a href="#s2">두 자료 한눈에</a><a href="#s3">사건 빈도 비교</a><a href="#s4">약 정보 비교</a><a href="#s5">INSPIRE에 들어 있는 표</a><a href="#s6">두 자료에 모두 있는 변수</a><a href="#s7">INSPIRE에만 있는 변수</a><a href="#s8">랄프톤 자료에만 있는 변수</a><a href="#s9">두 자료의 차이</a><a href="#s10">주제 예시</a><a href="#s11">INSPIRE에 없는 것</a></nav>
 <main class="band">
 <article>
-<p>INSPIRE는 서울대병원이 공개한 수술 환자 자료입니다. 랄프톤 자료에 없는 수술 중 기록이 들어 있습니다. INSPIRE 전체는 2011–2020년 모든 과의 수술 약 13만 건입니다. 이 안내는 버전 1.4.2 기준이고, 비율은 그중 일반외과 18세 이상 환자의 첫 수술 약 30,860명으로 셌습니다.</p>
+<p>INSPIRE는 서울대병원이 공개한 수술 환자 자료입니다. 랄프톤 자료에 없는 수술 중 기록이 들어 있습니다. 이 안내는 버전 1.4.2 기준이고, 비율은 그중 일반외과 18세 이상 환자의 첫 수술 약 30,860명으로 셌습니다.</p>
 <h2 id="s1">이용 조건</h2>
 <ol><li><b>승인은 각자 받습니다.</b> PhysioNet 계정, CITI 교육(Data or Specimens Only Research), 이용 서약 서명이 필요합니다. 승인까지 며칠 걸릴 수 있습니다.</li><li><b>자료는 남에게 줄 수 없습니다.</b> 팀원도 각자 승인받아야 볼 수 있습니다. 주최 측도 자료를 나눠 드릴 수 없습니다.</li><li><b>외부 AI에 자료를 올리는 것은 공유로 봅니다.</b> PhysioNet은 ChatGPT, Claude 같은 외부 AI에 자료를 붙여 넣는 것을 제3자 공유로 봅니다.</li><li><b>두 자료의 환자는 서로 다른 사람입니다.</b> 다른 병원 자료라 환자끼리 짝지을 수 없습니다.</li></ol>
 <p>신청: <a href="https://physionet.org/content/inspire/1.4.2/">INSPIRE 공식 페이지</a> · <a href="https://physionet.org/content/inspire/view-dua/1.4.2/">이용 서약</a></p>
