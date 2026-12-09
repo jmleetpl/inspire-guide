@@ -6,7 +6,7 @@ INSPIRE는 서울대병원이 공개한 수술 환자 자료입니다. 랄프톤
 
 1. **승인은 각자 받습니다.** PhysioNet 계정, CITI 교육(Data or Specimens Only Research), 이용 서약 서명이 필요합니다. 승인까지 며칠 걸릴 수 있습니다.
 2. **자료는 남에게 줄 수 없습니다.** 팀원도 각자 승인받아야 볼 수 있습니다. 주최 측도 자료를 나눠 드릴 수 없습니다.
-3. **외부 AI에 자료를 올리는 것은 공유로 봅니다.** PhysioNet은 ChatGPT, Claude 같은 외부 AI에 자료를 붙여 넣는 것을 제3자 공유로 봅니다.
+3. **AI 분석은 대회 Bedrock 환경에서만 합니다.** INSPIRE도 랄프톤 자료와 같이, 자료를 AI로 살펴보고 분석하는 일은 대회가 제공하는 AWS Bedrock 환경에서만 합니다. PhysioNet은 ChatGPT, Claude 같은 채팅 서비스에 자료를 붙여 넣는 것을 제3자 공유로 봅니다.
 4. **두 자료의 환자는 서로 다른 사람입니다.** 다른 병원 자료라 환자끼리 짝지을 수 없습니다.
 
 신청: [INSPIRE 공식 페이지](https://physionet.org/content/inspire/1.4.2/) · [이용 서약](https://physionet.org/content/inspire/view-dua/1.4.2/)
